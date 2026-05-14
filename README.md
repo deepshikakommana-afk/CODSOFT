@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CODSOFT Artificial Intelligence Internship
 
 This repository contains all Artificial Intelligence internship tasks completed under CodSoft.
@@ -40,3 +41,7 @@ A real-time face detection system developed using OpenCV and computer vision tec
 # Author
 
 CodSoft AI Internship Projects
+=======
+# CODSOFT
+Artificial Intelligence Internship Projects completed under CodSoft including NLP, Computer Vision, Machine Learning, Game AI, and Recommendation Systems using Python.
+>>>>>>> fd1e5e52906cd9fedd33eb95f2168c0eeda41d71
